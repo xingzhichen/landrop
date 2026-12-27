@@ -12,7 +12,7 @@ dependencies:
   file_picker: ^13.4.0
   qr_flutter: ^4.1.0
   shared_preferences: ^2.5.0
-  path_provider: ^2.1.0
+  path_provider: ^2.1.7
   archive: ^4.0.7
   characters: ^1.4.1
   path: ^1.9.1
